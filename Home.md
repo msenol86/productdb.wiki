@@ -22,3 +22,5 @@ Example Book Type:
   }
 }
 ```
+
+{"type_name": "book", "type_version": 3, "author": "Tolkien", "title": "Lord of the Rings"}
