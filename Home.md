@@ -23,4 +23,8 @@ Example Book Type:
 }
 ```
 
+Example product entry json for this type:
+
+```javascript
 {"type_name": "book", "type_version": 3, "author": "Tolkien", "title": "Lord of the Rings"}
+```
