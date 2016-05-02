@@ -2,6 +2,7 @@ Welcome to the productdb wiki!
 
 
 Example Book Type:
+```javascript
 {
   "author": {
     "type": "string",
@@ -20,3 +21,4 @@ Example Book Type:
     }
   }
 }
+```
